@@ -1,0 +1,93 @@
+@charset "UTF-8";
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-size: 1.1em;
+    background-color: wheat;
+}
+div.container {
+    background-color: rgba(255, 217, 0, 0.007);
+    margin: auto;
+    display: grid;
+    grid-template: repeat(3,auto) / auto ;
+}
+header {
+    background-color: white;
+    display: grid;
+    grid-template: auto / auto auto auto;
+    place-content: center space-around;
+    place-items: center;
+    grid-area: 1 / 1/ 2 / 1;
+}
+header h1 {
+    text-align: center;
+}
+section {
+    padding: 10px;
+}
+section h2 {
+    grid-area: 1 / 1 / 2 /1;
+    text-align: right;
+    margin: 7px;
+}
+fieldset {
+    border: none;
+    display: flex;
+    flex-flow: column;
+    border: 2px solid black;
+    margin: 12px auto;
+    border-radius: 10px;
+}
+legend {
+    text-align: center;
+    padding: 2px 5px;
+    border-radius: 5px;
+    font-weight: bold;
+    background-color: white;
+}
+form div {
+    margin: 5px;
+}
+input {
+    border-radius: 5px;
+    border: none;
+    background-color: white;
+}
+footer {
+    grid-area: 3 / 1 / 4 / 1;
+    background-color: white;
+    text-align: center;
+}
+fieldset.sex {
+    margin: 10px auto;
+}
+.sex div {
+    margin-right: auto;
+}
+fieldset.comentario {
+    display: flex;
+    flex-flow: row wrap;
+}
+fieldset textarea{
+    align-self: center;
+    border-radius: 5px;
+}
+/*.subtitulo {
+    background-color: white;
+    padding: 5px;
+}*/
+nav.conta {
+    background-color: black;
+    padding: 5px;
+    border-radius: 5px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+}
+#icon {
+    color: black;
+}
