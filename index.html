@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="shortcut icon" href="Sem título.png" type="image/x-icon">
-    <title>Form</title>
+    <title>OWS Form</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,7 +13,7 @@
             <div><a href=""><svg xmlns="http://www.w3.org/2000/svg" id="icon" width="30" height="30" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
                  <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/></svg></a>
                 </div>
-            <h1>OWS </h1>
+            <h1>OWS</h1>
             <nav class="conta">
                 <a href="https://g-glass.github.io/Perfil/"><strong>Conta</strong></a>
             </nav>
@@ -22,7 +22,7 @@
             <section>
                 <h2 ><ins class="subtitulo">OWS|Form</ins></h2>
                 <form action="arqivos.php" method="post" class="form">
-                    <fieldset>
+                    <fieldset class="fiel1">
                         <legend>Form</legend>
                         <div>
                             <label for="ncomp">Nome Completo:</label>
@@ -62,7 +62,7 @@
                             <input type="email" name="emal" id="email">
                         </div>
                     </fieldset>
-                    <fieldset>
+                    <fieldset class="fiel2">
                         <legend>Dados complementares</legend>
                         <div>
                             <label for="nensino">Nivel de Ensino:</label>
@@ -86,7 +86,7 @@
                             <input type="range" name="sins" id="nsins" min="1" max="10" class="rang">
                         </div>
                     </fieldset>
-                    <fieldset>
+                    <fieldset class="fiel3">
                         <legend>Dados familiares</legend>
                         <div>
                             <label for="npai">Nome do pai:</label>
@@ -116,7 +116,7 @@
                             </datalist>
                         </div>
                     </fieldset>
-                    <fieldset>
+                    <fieldset class="fiel4">
                         <legend>Desportos favoritos</legend>
                         <div>
                             <input type="checkbox" name="fut" id="fute">
@@ -139,18 +139,21 @@
                             <label for="futsa">Futsal</label>
                         </div>
                     </fieldset>
-                    <fieldset class="sex">
+                    <fieldset class="sex" id="fiel5">
                         <legend>Comentários(opcional)</legend>
                         <div>
                             <label for="desc">Escreva aqui:</label><br>
                             <textarea name="descre" id="desc" ></textarea>
                         </div>
                     </fieldset>
+                    <div class="sub">
+                        <input type="submit" value="Enviar" id="enviar">
+                    </div>
                 </form>
             </section>
         </main>
         <footer>
-            <p>Desenvolvido por: <br> <strong>©</strong><span>OWS</span></p>
+            <p>Desenvolvido por: <br> <strong>© 2025 </strong><span>OWS</span>-Open Web Service, inc.</p>
         </footer>
     </div>
 </body>
